@@ -2,6 +2,5 @@
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=aws,terraform,kubernetes,docker,jenkins,ansible,prometheus,grafana,postgres,linux,bash,git,github,python,java" height="34" alt="Skill Icons" />
   </a>
+  <img src="./assets/coffee.svg" height="34" width="34" alt="Coffee" />
 </p>
-
-![Coffee](https://img.shields.io/badge/Fuel-Coffee%20%E2%98%95-6F4E37?style=flat-square&logo=buy-me-a-coffee&logoColor=white)
